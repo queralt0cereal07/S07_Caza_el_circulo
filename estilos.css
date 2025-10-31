@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --fondo: #f8dc9b;
+    --texto: #7d6a42;
+}
+
+* {
+    box-sizing: border-box;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body, html {
+    height: 100%;
+    background: var(--fondo);
+    color: var(--texto);
+}
+
+main {
+    display: flex;
+    flex-direction: column;      /* elements en vertical */
+    justify-content: center;      /* centra verticalment */
+    align-items: center;          /* centra horitzontalment */
+    height: 100vh;                /* ocupa tota la finestra */
+}
+
+header h1 {
+    text-align: center;
+    font-size: 4em;
+    margin-bottom: 2rem;       /* espai sota el títol */
+}
+
+.instrucciones {
+    width: 60%;                   /* amplada del bloc */
+    text-align: center;            /* text centrat dins del bloc */ 
+    margin-bottom: 3rem;          /* separació respecte al canvas */
+    line-height: 1.5;             /* espai entre línies */
+}
+
+#contenedor {
+    width: 100%;
+    display: flex;
+    justify-content: center;   /* centra horitzontalment */
+    align-items: center;       /* centra vertical dins del div */
+}
